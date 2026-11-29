@@ -7,6 +7,17 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 <!-- Next Version Placeholder -->
 
+## [3.0.1](https://github.com/versuhq/plugin-maven/compare/v3.0.0...v3.0.1) - 2026-11-29
+
+### 🎨 Styling
+
+- Fix new lines and comments ([b3831ed](https://github.com/versuhq/plugin-maven/commit/b3831edf94d931523a4dc16ecf7b4a03fabda953))
+
+### 🔁 CI
+
+- Build and test the release before committing and tagging ([43ce6ce](https://github.com/versuhq/plugin-maven/commit/43ce6cee8e7f16706b06057f3db6f035096d0e54))
+- Skip finalize on dry runs ([579f40c](https://github.com/versuhq/plugin-maven/commit/579f40cd0167fc44b6457d6403c53c2147dadc57))
+
 ## [3.0.0](https://github.com/versuhq/plugin-maven/compare/v2.0.6...v3.0.0) - 2026-11-29
 
 ### ✨ Features
