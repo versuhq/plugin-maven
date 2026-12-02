@@ -7,6 +7,16 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 <!-- Next Version Placeholder -->
 
+## [5.0.0](https://github.com/versuhq/plugin-maven/compare/v4.0.1...v5.0.0) - 2026-12-02
+
+### ✨ Features
+
+* Require @versu/core 6 ([eeecea2](https://github.com/versuhq/plugin-maven/commit/eeecea2ce7b6b0792c00a30aefccaeb72dd8d461))
+
+### 🔁 CI
+
+* Release with versuhq/versu@v6 ([c1630f0](https://github.com/versuhq/plugin-maven/commit/c1630f095cedcda2f5397415d7753dd41dc908d3))
+
 ## [4.0.1](https://github.com/versuhq/plugin-maven/compare/v4.0.0...v4.0.1) - 2026-11-30
 
 ### 🤖 Build
